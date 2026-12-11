@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Hamza Develops: AI that holds up outside the demo.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0e13"/>
+      <stop offset="0.7" stop-color="#101822"/>
+      <stop offset="1" stop-color="#12202a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <g transform="translate(64 62)">
+    <circle cx="28" cy="28" r="25" fill="none" stroke="#f6f2ea" stroke-width="3.4"/>
+    <path d="M21 19.5l-8.5 8.5 8.5 8.5M35 19.5l8.5 8.5-8.5 8.5M31 16.5l-6 23" fill="none" stroke="#c5e384" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="38" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="500" fill="#c5e384">Hamza Develops</text>
+  </g>
+  <text x="64" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="500" fill="#f6f2ea">AI that holds up <tspan font-style="italic" fill="#58d6a9">outside the demo.</tspan></text>
+  <text x="64" y="236" font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#b6c1cc">Hamza Shueib · AI and full-stack engineer</text>
+  <path d="M760 268 C 800 248, 830 288, 870 268 S 940 248, 980 268 S 1050 288, 1090 268 S 1130 256, 1136 262" fill="none" stroke="#f0b34a" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
