@@ -28,6 +28,15 @@ Both codebases are private, so the links above go to the product sites.
 **Build:** TypeScript · Java · Python · React · Angular · Spring Boot · Node.js · GraphQL · SQL<br>
 **Run:** AWS · Azure AI · Supabase · PostgreSQL · Docker
 
+### Shipping lately
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hamza24v/hamza24v/output/snake-dark.svg">
+  <img alt="My GitHub contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/hamza24v/hamza24v/output/snake-light.svg">
+</picture>
+
+Most of my work is in private repositories, so it shows up here as contribution counts rather than public code.
+
 ### Find me
 
 [hamzashueib.com](https://hamzashueib.com) · [LinkedIn](https://www.linkedin.com/in/hamza-shueib)
